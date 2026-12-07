@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="repository.loioskin" name="loioskin Repository" version="1.0.0" provider-name="RubénSDFA1laberot">
+    <extension point="xbmc.addon.repository" name="loioskin Repository">
+        <dir>
+            <info compressed="false">https://loioloio.github.io/loioskin/addons.xml</info>
+            <checksum>https://loioloio.github.io/loioskin/addons.xml.md5</checksum>
+            <datadir zip="true">https://loioloio.github.io/loioskin/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">loioskin Repository</summary>
+        <summary lang="en_US">loioskin Repository</summary>
+        <summary lang="es_ES">Repositorio de loioskin</summary>
+        <description lang="en_GB">Official repository for installing and updating loioskin.</description>
+        <description lang="en_US">Official repository for installing and updating loioskin.</description>
+        <description lang="es_ES">Repositorio oficial para instalar y actualizar loioskin.</description>
+        <disclaimer lang="en_GB">Third-party repository; safe to uninstall.</disclaimer>
+        <disclaimer lang="en_US">Third-party repository; safe to uninstall.</disclaimer>
+        <disclaimer lang="es_ES">Repositorio de terceros; se puede desinstalar sin riesgo.</disclaimer>
+        <platform>all</platform>
+        <source>https://github.com/loioloio/skin.loioskin</source>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

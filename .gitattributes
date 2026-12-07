@@ -1,0 +1,8 @@
+* text=auto
+addons.xml text eol=lf
+addons.xml.md5 text eol=lf
+*.xml text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.zip binary

@@ -1,0 +1,92 @@
+loioskin, a Kodi 21 Omega skin based on Estuary, with 7 themes.
+Author: RubénSDFA1laberot
+
+--------------------------------------------------------------------------
+
+Own work license
+
+Original artwork (panels, backgrounds, textures, custom icons drawn for
+the skin, and the RetroPixel font) is licensed under:
+
+    Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+    https://creativecommons.org/licenses/by-sa/4.0/
+
+--------------------------------------------------------------------------
+
+Estuary
+
+loioskin is derived from Estuary, by phil65 and Ichabod Fletchman (Team Kodi).
+Files taken from Estuary, and XML files modified from them, keep their
+original license:
+
+  - Artwork: CC BY-SA 4.0
+             https://creativecommons.org/licenses/by-sa/4.0/
+  - Code:    GNU GPL, version 2.0
+             https://www.gnu.org/licenses/gpl-2.0
+
+--------------------------------------------------------------------------
+
+Icons
+
+Each icon set retains its upstream license:
+
+  - Theme 1 (95): Chicago95, by grassmunk and contributors
+    (GPL-3.0-or-later / MIT, per its README).
+    https://github.com/grassmunk/Chicago95
+
+  - Theme 2 (XP): B00merang-Artwork/Windows-XP (GPL-2.0), rescaled only.
+    https://github.com/B00merang-Artwork/Windows-XP
+    Weather and settings icons are original artwork.
+
+  - Theme 4 (10):
+    https://github.com/B00merang-Artwork/Windows-10
+
+  - Theme 5 (11):
+    Search, settings, and power icons on the taskbar are from
+    Fluent UI System Icons, by Microsoft (MIT).
+    https://github.com/microsoft/fluentui-system-icons
+
+  - Theme 6: Papirus, by PapirusDevelopmentTeam (GPL-3.0).
+    https://github.com/PapirusDevelopmentTeam/papirus-icon-theme
+    Tux is by Larry Ewing, created with The GIMP; free to use with
+    attribution.
+
+  - Theme 7: WhiteSur, by vinceliuice (GPL-3.0).
+    https://github.com/vinceliuice/WhiteSur-icon-theme
+    The start menu icon is original artwork.
+
+--------------------------------------------------------------------------
+
+Fonts
+
+  - Noto Sans and Noto Mono (SIL OFL 1.1): fonts/noto_license.txt
+  - Open Sans (SIL OFL 1.1): fonts/opensans_license.txt
+  - Inter (SIL OFL 1.1): fonts/inter_license.txt
+  - Google Sans Flex (SIL OFL 1.1): fonts/googlesansflex_license.txt
+  - W95FA (SIL OFL 1.1): fonts/w95fa_license.txt
+  - Roboto (Apache-2.0): fonts/roboto_license.txt
+  - RetroPixel: original, CC BY-SA 4.0.
+
+--------------------------------------------------------------------------
+
+Other resources
+
+  - extras/home-images: photos from pxhere.com under CC0 (see the LICENSE
+    file in that folder).
+  - media/windows/subtitles/flags: flags by Go Squared Ltd. (MIT, see the
+    LICENSE.txt file in that folder).
+
+--------------------------------------------------------------------------
+
+Trademarks
+
+Microsoft, Windows, and their logos are trademarks of Microsoft Corporation.
+Apple and macOS are trademarks of Apple Inc. Linux is a trademark of Linus
+Torvalds. This skin is not affiliated with any of these companies or people.
+
+--------------------------------------------------------------------------
+
+Add-on notice
+
+This is a third-party skin and can be uninstalled safely. It is not part
+of Kodi or Team Kodi.
