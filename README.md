@@ -1,6 +1,8 @@
 # loioskin Repository
 
-Kodi repository for installing and updating [loioskin](https://github.com/loioloio/skin.loioskin).
+Kodi repository for installing and updating **loioskin**.
+
+**Source code repository:** https://github.com/loioloio/skin.loioskin
 
 ## Installation
 
@@ -15,13 +17,13 @@ Kodi repository for installing and updating [loioskin](https://github.com/loiolo
 
 ### Option 2: Manual ZIP Install
 
-1. Download `skin.loioskin-1.0.0.zip` from [Releases](https://github.com/loioloio/skin.loioskin/releases/latest)
-2. In Kodi: **Settings -> Add-ons -> Install from zip file** and select the downloaded file (manual installs do not receive automatic updates)
+1. Download `repository.loioskin-1.0.0.zip` (recommended for updates) or `skin.loioskin-1.0.0.zip` from [Releases](https://github.com/loioloio/loioskin/releases/latest)
+2. In Kodi: **Settings -> Add-ons -> Install from zip file** and select the downloaded file
 
 ## Requirements
 
 - Kodi 21 (Omega)
 
-## Source
+## Source Code
 
-- [skin.loioskin](https://github.com/loioloio/skin.loioskin)
+The skin source code, screenshots and documentation are located at [loioloio/skin.loioskin](https://github.com/loioloio/skin.loioskin).
